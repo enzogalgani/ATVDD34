@@ -1,0 +1,332 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a1128;
+    color: #fff;
+    min-height: 100vh;               
+    background-image: url("assets.img/Gear 5 luffy.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content-area {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;         
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.sidebar {
+    width: 100%;
+    background: rgba(12, 18, 30, 0.85);
+    backdrop-filter: blur(14px);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo-icon {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f59e0b;
+}
+
+.nav-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.nav-icons a {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-icons a.active,
+.nav-icons a:hover {
+    background-color: #f59e0b;
+    color: #080c14;
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    align-content: end;
+}
+
+.hero-banner {
+    background: rgba(10, 15, 25, 0.65);
+    backdrop-filter: blur(16px);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(241, 196, 15, 0.15);
+    color: #f59e0b;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.hero-banner h1 {
+    font-size: 26px;
+    margin: 12px 0 6px;
+    letter-spacing: 1px;
+    color: #f59e0b;
+}
+
+.game-subtitle {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.button-primary {
+    display: block;                
+    width: 100%;
+    text-align: center;
+    background-color: #f59e0b;
+    color: #080c14;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.button-primary:hover {
+    background: #d97706;
+    transform: translateY(-2px);
+}
+
+
+.side-widgets {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.widget {
+    background: rgba(12, 18, 30, 0.75);
+    backdrop-filter: blur(16px);
+    padding: 16px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.desconto-widget {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.widget-title {
+    font-size: 16px;
+    color: #fff;
+}
+
+.desconto-tag {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4ade80;
+}
+
+.button-cupom {
+    background: #f59e0b;
+    color: #0a1128;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.button-cupom:hover {
+    background: #d97706;
+    color: #080c14;
+}
+
+.product-widget {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.product-widget img {
+    width: 100%;                     
+    height: auto;
+    max-height: 260px;               
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.widget-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.widget-footer h4 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.price {
+    font-size: 17px;
+    color: #4ade80;
+    font-weight: 600;
+}
+
+.button-small {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    background: #f59e0b;
+    color: #080c14;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.button-small:hover {
+    transform: scale(1.05);
+    background: #d97706;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px 0;
+    color: #9ca3af;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 14px;
+    background: rgba(10, 17, 40, 0.8);
+}
+
+
+@media (min-width: 768px) {
+    .layout {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        position: sticky;
+        top: 0;
+        width: 90px;
+        height: 100vh;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding: 30px 0;
+        border-bottom: none;
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .logo-icon {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    .nav-icons {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-content {
+        padding: 32px;
+        gap: 24px;
+    }
+
+    .hero-banner {
+        padding: 30px;
+    }
+
+    .hero-banner h1 {
+        font-size: 32px;
+    }
+
+    .game-subtitle {
+        font-size: 18px;
+    }
+
+    .button-primary {
+        display: inline-block;
+        width: auto;
+    }
+
+    .side-widgets {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .side-widgets > .widget,
+    .side-widgets > .desconto-widget,
+    .side-widgets > .product-widget {
+        flex: 1;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .main-content {
+        grid-template-columns: 1fr 320px;
+        padding: 40px;
+        align-items: end;
+    }
+
+    .hero-banner h1 {
+        font-size: 38px;
+    }
+
+    .side-widgets {
+        flex-direction: column;
+    }
+
+    .product-widget img {
+        max-height: 360px;
+    }
+}
